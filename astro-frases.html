@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>AstroFrases — Monte Frases pelo Espaço 🚀</title>
+<meta name="description" content="AstroFrases: jogo de leitura com o Astro Bot. Monte frases curtas de 2, 3, 4 e 5 palavras." />
+<meta name="theme-color" content="#0a0e2e" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZTg0NzhmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGEwZTJlIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJoZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Q2ZTBlZiIvPjwvbGluZWFyR3JhZGllbnQ+CjxyYWRpYWxHcmFkaWVudCBpZD0iZXllIiBjeD0iNDAlIiBjeT0iMzUlIiByPSI3MCUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2Q4ZjhmZiIvPjxzdG9wIG9mZnNldD0iNDUlIiBzdG9wLWNvbG9yPSIjNWZlMGZmIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTZiNmVlIi8+PC9yYWRpYWxHcmFkaWVudD4KPC9kZWZzPgo8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNSIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMTEiIGN5PSIxMyIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTMiIGN5PSIxMiIgcj0iMS4yIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTMiIGN5PSI0OSIgcj0iMS4xIiBmaWxsPSIjZmZmIi8+CjxwYXRoIGQ9Ik0xNiAzMSBDMTYgMTkgMjMgMTIgMzIgMTIgQzQxIDEyIDQ4IDE5IDQ4IDMxIEw0OCA0MCBDNDggNDggNDEgNTIgMzIgNTIgQzIzIDUyIDE2IDQ4IDE2IDQwIFoiIGZpbGw9InVybCgjaGQpIiBzdHJva2U9IiNiY2QwZmYiIHN0cm9rZS13aWR0aD0iMC42Ii8+CjxyZWN0IHg9IjI0IiB5PSI1MCIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjIuNCIgZmlsbD0iI2NkZDhlYyIvPjxyZWN0IHg9IjM0IiB5PSI1MCIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjIuNCIgZmlsbD0iI2NkZDhlYyIvPgo8cmVjdCB4PSIyMCIgeT0iMjQiIHdpZHRoPSIyNCIgaGVpZ2h0PSIxNyIgcng9IjguNSIgZmlsbD0iIzBjMTAyMCIvPgo8Y2lyY2xlIGN4PSIyNy41IiBjeT0iMzIuNyIgcj0iNC4yIiBmaWxsPSJ1cmwoI2V5ZSkiLz48Y2lyY2xlIGN4PSIzNi41IiBjeT0iMzIuNyIgcj0iNC4yIiBmaWxsPSJ1cmwoI2V5ZSkiLz4KPGNpcmNsZSBjeD0iMjYuMiIgY3k9IjMxLjIiIHI9IjEuMSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM1LjIiIGN5PSIzMS4yIiByPSIxLjEiIGZpbGw9IiNmZmYiLz4KPGNpcmNsZSBjeD0iNTAiIGN5PSI0OCIgcj0iMTMiIGZpbGw9IiM1Y2YzOWEiIHN0cm9rZT0iIzBhMGUyZSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjUwIiB5PSI0OCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzBhMGUyZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiPkFhPC90ZXh0Pgo8L3N2Zz4K" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --space-1:#0a0e2e;--space-2:#161b54;--space-3:#232a78;
+    --cyan:#2be3ff;--cyan-deep:#13b8e8;--blue:#2b7cff;--blue-deep:#1759d8;
+    --white:#ffffff;--pink:#ff6fae;--yellow:#ffd34a;--green:#36e07a;--green-deep:#1eae57;--red:#ff6b6b;
+    --font:'Fredoka','Baloo 2',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html,body{min-height:100%;}
+  body{font-family:var(--font);color:var(--white);
+    background:radial-gradient(circle at 20% 15%,#26307e 0%,var(--space-2) 35%,var(--space-1) 100%);
+    background-attachment:fixed;overflow-x:hidden;position:relative;min-height:100dvh;}
+  .stars{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+  .stars span{position:absolute;background:#fff;border-radius:50%;opacity:.8;animation:twinkle 3s infinite ease-in-out;}
+  @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8);}50%{opacity:1;transform:scale(1.25);}}
+  .planet{position:fixed;border-radius:50%;z-index:0;filter:blur(.3px);opacity:.85;pointer-events:none;}
+  #p1{width:130px;height:130px;right:-30px;top:8%;background:radial-gradient(circle at 35% 30%,#ffd6f0,#ff6fae 60%,#c23c84);box-shadow:0 0 40px rgba(255,111,174,.5);}
+  #p2{width:70px;height:70px;left:-15px;bottom:12%;background:radial-gradient(circle at 35% 30%,#7be0ff,#2b7cff 60%,#173a9e);box-shadow:0 0 30px rgba(43,124,255,.5);}
+
+  .app{position:relative;z-index:2;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(10px,2.2vh,18px) clamp(10px,3vw,18px);}
+
+  .screen{width:100%;max-width:820px;display:none;flex-direction:column;align-items:center;}
+  .screen.active{display:flex;animation:fadeIn .45s ease both;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+
+  .title{font-family:'Baloo 2',var(--font);font-weight:800;text-align:center;line-height:1.05;font-size:clamp(32px,7.6vw,60px);letter-spacing:.5px;
+    background:linear-gradient(180deg,#fff,#ffd6ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 4px 0 rgba(20,30,90,.35);}
+  .subtitle{font-size:clamp(15px,3.6vw,20px);color:#f0c4dd;margin-top:6px;text-align:center;font-weight:500;}
+
+  .name-box{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:clamp(16px,3vh,26px);width:100%;}
+  .name-box label{font-size:clamp(15px,3.6vw,18px);color:#f3d6e7;font-weight:600;}
+  .name-box input{font-family:var(--font);font-weight:700;font-size:clamp(18px,4.5vw,22px);text-align:center;color:#3a1026;
+    width:min(320px,90%);padding:12px 18px;border-radius:18px;border:3px solid rgba(255,255,255,.5);
+    background:linear-gradient(180deg,#ffffff,#ffeef6);box-shadow:0 6px 0 rgba(0,0,0,.18),inset 0 2px 4px #fff;outline:none;transition:border-color .15s,box-shadow .15s;}
+  .name-box input::placeholder{color:#c08aa6;font-weight:600;}
+  .name-box input:focus{border-color:var(--yellow);box-shadow:0 0 0 4px rgba(255,211,74,.3),0 6px 0 rgba(0,0,0,.18);}
+  .name-msg{font-size:13px;color:var(--yellow);font-weight:600;height:0;opacity:0;overflow:hidden;transition:opacity .2s;}
+  .name-msg.show{height:auto;opacity:1;}
+  .name-box.ask input{border-color:var(--yellow);animation:shake .4s;}
+
+  .levels{display:flex;gap:clamp(10px,2.4vw,16px);flex-wrap:wrap;justify-content:center;margin-top:clamp(18px,3.4vh,30px);width:100%;}
+  .level-btn{flex:1 1 0;min-width:104px;max-width:200px;min-height:clamp(112px,19vh,148px);border:none;cursor:pointer;color:#fff;
+    border-radius:26px;padding:clamp(12px,2.2vh,20px) clamp(8px,2vw,14px);font-family:var(--font);font-weight:600;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+    box-shadow:0 9px 0 rgba(0,0,0,.35),0 14px 24px rgba(0,0,0,.32),inset 0 2px 6px rgba(255,255,255,.35);transition:transform .12s,box-shadow .12s;}
+  .level-btn .num{font-family:'Baloo 2',var(--font);font-weight:800;font-size:clamp(38px,8.5vw,54px);line-height:1;text-shadow:0 3px 0 rgba(0,0,0,.2);}
+  .level-btn .lbl{font-size:clamp(13px,3.2vw,17px);font-weight:600;}
+  .level-btn .dots{font-size:clamp(12px,3vw,18px);letter-spacing:2px;opacity:.95;}
+  .level-btn:active{transform:translateY(6px);}
+  .level-btn.l2{background:linear-gradient(160deg,#2b9cff,#1759d8);}
+  .level-btn.l3{background:linear-gradient(160deg,#9b6bff,#6c34d8);}
+  .level-btn.l4{background:linear-gradient(160deg,#ff8bbf,#e8478f);}
+  .level-btn.l5{background:linear-gradient(160deg,#36e07a,#1eae57);}
+
+  .hint{margin-top:clamp(14px,2.6vh,24px);font-size:clamp(12.5px,3.2vw,14px);color:#d6a9c4;text-align:center;max-width:470px;line-height:1.5;}
+
+  /* ASTRO BOT */
+  .astro{width:140px;height:152px;position:relative;filter:drop-shadow(0 14px 16px rgba(0,0,0,.45));animation:astroFloat 3.6s ease-in-out infinite;}
+  @keyframes astroFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+  .astro .arm{position:absolute;top:66px;width:20px;height:44px;border-radius:12px;z-index:1;background:linear-gradient(160deg,#ffffff,#d9e2f1);box-shadow:inset 0 3px 4px #fff,inset 0 -5px 7px rgba(140,160,200,.5),0 3px 5px rgba(0,0,0,.25);}
+  .astro .arm::after{content:"";position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);width:23px;height:21px;border-radius:50%;background:radial-gradient(circle at 40% 32%,#6aa8ff,#1e5fd8);box-shadow:0 2px 4px rgba(0,0,0,.3);}
+  .astro .arm.l{left:1px;transform:rotate(15deg);}
+  .astro .arm.r{right:1px;transform:rotate(-15deg);}
+  .astro .foot{position:absolute;bottom:0;width:40px;height:26px;z-index:1;background:linear-gradient(180deg,#f0f4fc 0%,#cdd8ec 55%,#a6b6d6 100%);box-shadow:inset 0 3px 4px #fff,0 5px 7px rgba(0,0,0,.3);}
+  .astro .foot.l{left:22px;border-radius:14px 9px 16px 18px;transform:rotate(-4deg);}
+  .astro .foot.r{right:22px;border-radius:9px 14px 18px 16px;transform:rotate(4deg);}
+  .astro .body{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:122px;height:120px;z-index:2;background:linear-gradient(155deg,#ffffff 0%,#f2f6fc 48%,#d6e0ef 100%);border-radius:48% 48% 44% 44%/55% 55% 46% 46%;box-shadow:inset 0 10px 14px rgba(255,255,255,.95),inset 0 -16px 26px rgba(150,170,210,.5),inset 0 0 0 1px rgba(255,255,255,.55),0 10px 16px rgba(0,0,0,.22);}
+  .astro .gloss{position:absolute;top:10px;left:18px;width:44px;height:28px;border-radius:50%;transform:rotate(-20deg);filter:blur(2px);background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,0));}
+  .astro .face{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:97px;height:73px;border-radius:46px;z-index:3;display:flex;align-items:center;justify-content:center;gap:16px;background:radial-gradient(115% 120% at 50% 26%,#3a4163 0%,#10131f 55%,#04050b 100%);box-shadow:inset 0 -7px 13px #000,inset 0 5px 11px rgba(95,110,160,.5),0 4px 9px rgba(0,0,0,.4);}
+  .astro .face::before{content:"";position:absolute;top:6px;left:13px;right:13px;height:19px;border-radius:40px;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,0));}
+  .astro .eye{position:relative;width:27px;height:27px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#d8f8ff 0%,#5fe0ff 40%,#16b6ee 100%);box-shadow:0 0 14px rgba(70,215,255,.95),0 0 28px rgba(70,215,255,.5),inset 0 -3px 6px rgba(8,90,140,.6);animation:astroBlink 4.6s infinite;}
+  .astro .eye .spark{position:absolute;top:5px;left:6px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.95;}
+  @keyframes astroBlink{0%,93%,100%{transform:scaleY(1);}96%{transform:scaleY(.12);}}
+  .astro.happy{animation:astroHop .6s ease;}
+  .astro.happy .eye{height:13px;border-radius:0 0 16px 16px;animation:none;}
+  .astro.happy .eye .spark{opacity:0;}
+  @keyframes astroHop{0%,100%{transform:translateY(0) rotate(0);}30%{transform:translateY(-18px) rotate(-5deg);}62%{transform:translateY(-7px) rotate(4deg);}}
+
+  /* TELA DE JOGO */
+  .topbar{width:100%;max-width:760px;display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+  .icon-btn{width:50px;height:50px;border:none;border-radius:16px;cursor:pointer;font-size:24px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.18);transition:transform .1s,background .15s;}
+  .icon-btn:active{transform:scale(.9);}
+  .icon-btn:hover{background:rgba(255,255,255,.22);}
+  .progress{font-weight:600;font-size:15px;color:#f3d6e7;background:rgba(255,255,255,.1);padding:8px 16px;border-radius:30px;display:flex;align-items:center;gap:8px;}
+  .progress b{color:var(--yellow);}
+
+  .stage{width:100%;max-width:620px;display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.2vh,16px);}
+  .bot-row{display:flex;align-items:flex-end;justify-content:center;}
+  .speech{position:relative;background:#fff;color:#1a2350;font-weight:600;padding:10px 16px;border-radius:18px;font-size:15px;margin-left:-6px;margin-bottom:34px;max-width:210px;box-shadow:0 6px 14px rgba(0,0,0,.25);}
+  .speech::after{content:"";position:absolute;left:-9px;bottom:14px;border:8px solid transparent;border-right-color:#fff;}
+
+  .image-card{position:relative;width:100%;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06));border:2px solid rgba(255,255,255,.22);border-radius:30px;padding:clamp(12px,2.4vh,18px);display:flex;flex-direction:column;align-items:center;gap:8px;box-shadow:0 14px 30px rgba(0,0,0,.3),inset 0 2px 8px rgba(255,255,255,.18);}
+  .emoji{font-size:clamp(56px,min(22vw,17vh),120px);line-height:1;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35));animation:floaty 3.4s ease-in-out infinite;}
+  @keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  .speak-btn{display:flex;align-items:center;gap:8px;border:none;cursor:pointer;font-family:var(--font);font-weight:600;font-size:16px;color:#0a1440;background:linear-gradient(180deg,#ffe27a,var(--yellow));padding:10px 20px;border-radius:30px;box-shadow:0 6px 0 #d9a91f,0 10px 16px rgba(0,0,0,.25);transition:transform .1s,box-shadow .1s;}
+  .speak-btn:active{transform:translateY(4px);box-shadow:0 2px 0 #d9a91f;}
+
+  /* frase em construção (slots) */
+  .slots{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;min-height:58px;}
+  .slot{min-width:78px;height:56px;border-radius:14px;border:3px dashed rgba(255,255,255,.4);background:rgba(8,14,55,.5);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:21px;color:#fff;padding:0 14px;transition:.18s;}
+  .slot.next{border-style:solid;border-color:var(--yellow);box-shadow:0 0 0 4px rgba(255,211,74,.25),0 0 16px rgba(255,211,74,.4);animation:pulse 1.3s infinite;}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,211,74,.2),0 0 12px rgba(255,211,74,.35);}50%{box-shadow:0 0 0 7px rgba(255,211,74,.32),0 0 22px rgba(255,211,74,.6);}}
+  .slot.filled{border-style:solid;border-color:transparent;background:linear-gradient(160deg,var(--green),var(--green-deep));box-shadow:0 6px 0 #169349,0 8px 14px rgba(0,0,0,.25);animation:pop .3s ease;}
+  @keyframes pop{0%{transform:scale(.4);}70%{transform:scale(1.12);}100%{transform:scale(1);}}
+
+  /* palavras (opções) */
+  .options{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:4px;}
+  .word{min-width:90px;height:62px;border:none;cursor:pointer;border-radius:18px;font-family:var(--font);font-weight:700;font-size:22px;color:#0a1440;padding:0 18px;
+    background:linear-gradient(180deg,#ffffff,#ffe0ee);box-shadow:0 7px 0 #e0a6c4,0 12px 18px rgba(0,0,0,.28),inset 0 2px 4px #fff;transition:transform .1s,box-shadow .1s,opacity .2s;}
+  .word:hover{transform:translateY(-3px);}
+  .word:active{transform:translateY(4px);box-shadow:0 3px 0 #e0a6c4;}
+  .word.used{opacity:.28;pointer-events:none;transform:scale(.92);filter:grayscale(.4);}
+  .word.wrong{animation:shake .4s;background:linear-gradient(180deg,#ffd0d0,#ff9b9b);box-shadow:0 7px 0 #d65a5a;}
+  @keyframes shake{0%,100%{transform:translateX(0);}20%{transform:translateX(-9px);}40%{transform:translateX(9px);}60%{transform:translateX(-6px);}80%{transform:translateX(6px);}}
+
+  .celebrate{position:fixed;inset:0;z-index:30;display:none;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.4vh,18px);padding:16px;overflow-y:auto;background:radial-gradient(circle at 50% 40%,rgba(20,30,90,.55),rgba(8,12,40,.82));backdrop-filter:blur(3px);}
+  .celebrate.show{display:flex;animation:fadeIn .3s ease;}
+  .celebrate .word-done{font-family:'Baloo 2',var(--font);font-weight:800;font-size:clamp(28px,6.5vw,52px);text-align:center;max-width:90%;background:linear-gradient(180deg,#fff,#ffd6ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 5px 0 rgba(0,0,0,.25);line-height:1.15;}
+  .celebrate .praise{font-size:clamp(24px,6vw,40px);font-weight:700;color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.4);}
+  .celebrate .praise b{color:var(--yellow);}
+  .next-btn{border:none;cursor:pointer;font-family:var(--font);font-weight:700;font-size:22px;color:#06351c;background:linear-gradient(180deg,#5cf39a,var(--green));padding:16px 38px;border-radius:30px;display:flex;align-items:center;gap:10px;box-shadow:0 8px 0 var(--green-deep),0 14px 22px rgba(0,0,0,.3);transition:transform .1s,box-shadow .1s;margin-top:8px;}
+  .next-btn:active{transform:translateY(5px);box-shadow:0 3px 0 var(--green-deep);}
+  .confetti{position:absolute;top:-40px;font-size:30px;animation:fall linear forwards;pointer-events:none;}
+  @keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.9;}}
+
+  @media (max-width:430px){
+    .word{min-width:78px;height:56px;font-size:19px;padding:0 14px;border-radius:16px;}
+    .slot{min-width:68px;height:50px;font-size:18px;padding:0 10px;}
+    .options{gap:9px;}
+    .slots{gap:8px;min-height:50px;}
+    .speech{max-width:150px;font-size:13px;margin-bottom:30px;}
+    .icon-btn{width:44px;height:44px;font-size:20px;border-radius:14px;}
+    .progress{font-size:12.5px;padding:6px 12px;gap:4px;}
+  }
+  @media (max-width:360px){ .astro{zoom:.84;} .word{min-width:66px;height:52px;font-size:17px;padding:0 11px;} }
+  @media (orientation:landscape) and (max-height:640px){
+    .app{justify-content:flex-start;padding:10px 16px;}
+    .topbar{margin-bottom:4px;}
+    .stage{max-width:1040px;display:grid;align-items:center;gap:8px clamp(18px,4vw,40px);grid-template-columns:minmax(180px,0.8fr) minmax(0,1.2fr);grid-template-areas:"bot slots" "image options";}
+    .bot-row{grid-area:bot;justify-content:flex-start;align-items:center;}
+    .image-card{grid-area:image;align-self:start;width:100%;}
+    .slots{grid-area:slots;align-self:end;}
+    .options{grid-area:options;align-self:start;}
+    .astro{zoom:.6;}
+    .emoji{font-size:clamp(42px,26vh,92px);}
+    .image-card{padding:10px;}
+    .speech{margin-bottom:14px;max-width:160px;}
+    .word{height:54px;min-width:80px;font-size:19px;}
+    .slot{height:46px;min-width:70px;font-size:17px;}
+    .celebrate .astro{zoom:.55;}
+  }
+  @media (orientation:portrait) and (max-height:680px){ .bot-row .astro{zoom:.8;} .stage{gap:9px;} }
+</style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="planet" id="p1"></div>
+  <div class="planet" id="p2"></div>
+
+  <div class="app">
+    <!-- TELA INICIAL -->
+    <section class="screen active" id="home">
+      <div class="astro" aria-hidden="true">
+        <div class="arm l"></div><div class="arm r"></div>
+        <div class="body"><div class="gloss"></div>
+          <div class="face"><div class="eye l"><span class="spark"></span></div><div class="eye r"><span class="spark"></span></div></div>
+        </div>
+        <div class="foot l"></div><div class="foot r"></div>
+      </div>
+      <h1 class="title">AstroFrases</h1>
+      <p class="subtitle">🚀 Monte frases pelo espaço</p>
+
+      <div class="name-box">
+        <label for="playerName">👾 Quem vai jogar hoje?</label>
+        <input id="playerName" type="text" maxlength="16" placeholder="Digite o nome" autocomplete="off" />
+        <span class="name-msg" id="nameMsg">Escreva o nome para começar 🚀</span>
+      </div>
+
+      <div class="levels">
+        <button class="level-btn l2" onclick="startGame(2)"><span class="num">2</span><span class="lbl">palavras</span><span class="dots">● ●</span></button>
+        <button class="level-btn l3" onclick="startGame(3)"><span class="num">3</span><span class="lbl">palavras</span><span class="dots">● ● ●</span></button>
+        <button class="level-btn l4" onclick="startGame(4)"><span class="num">4</span><span class="lbl">palavras</span><span class="dots">● ● ● ●</span></button>
+        <button class="level-btn l5" onclick="startGame(5)"><span class="num">5</span><span class="lbl">palavras</span><span class="dots">● ● ● ● ●</span></button>
+      </div>
+      <p class="hint">Escolha o tamanho da frase! O Astro Bot fala a frase e mostra uma figura. Toque nas palavras na ordem certa para montá-la. 🌟</p>
+    </section>
+
+    <!-- TELA DE JOGO -->
+    <section class="screen" id="game">
+      <div class="topbar">
+        <button class="icon-btn" onclick="goHome()" title="Voltar">🏠</button>
+        <div class="progress">⭐ <b id="score">0</b> acertos &nbsp;•&nbsp; <span id="tag">2</span> palavras</div>
+        <button class="icon-btn" onclick="speakSentence()" title="Ouvir de novo">🔊</button>
+      </div>
+      <div class="stage">
+        <div class="bot-row">
+          <div class="astro" id="botGame" aria-hidden="true">
+            <div class="arm l"></div><div class="arm r"></div>
+            <div class="body"><div class="gloss"></div>
+              <div class="face"><div class="eye l"><span class="spark"></span></div><div class="eye r"><span class="spark"></span></div></div>
+            </div>
+            <div class="foot l"></div><div class="foot r"></div>
+          </div>
+          <div class="speech" id="speech">Que frase é essa?</div>
+        </div>
+        <div class="image-card">
+          <div class="emoji" id="emoji">🐱</div>
+          <button class="speak-btn" onclick="speakSentence()">🔊 Ouvir a frase</button>
+        </div>
+        <div class="slots" id="slots"></div>
+        <div class="options" id="options"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CELEBRAÇÃO -->
+  <div class="celebrate" id="celebrate">
+    <div class="astro happy" id="botCelebrate" aria-hidden="true">
+      <div class="arm l"></div><div class="arm r"></div>
+      <div class="body"><div class="gloss"></div>
+        <div class="face"><div class="eye l"><span class="spark"></span></div><div class="eye r"><span class="spark"></span></div></div>
+      </div>
+      <div class="foot l"></div><div class="foot r"></div>
+    </div>
+    <div class="word-done" id="wordDone">O GATO DORME</div>
+    <div class="praise" id="praiseLine">🎉 Parabéns! 🎉</div>
+    <button class="next-btn" onclick="nextSentence()">Próxima frase 🚀</button>
+  </div>
+
+<script>
+/* ====== FRASES POR NÍVEL (nº de palavras) ====== */
+const SENTENCES = {
+  2: [
+    {e:"🐱", s:["GATO","DORME"]},
+    {e:"🦆", s:["PATO","NADA"]},
+    {e:"👶", s:["BEBÊ","CHORA"]},
+    {e:"☀️", s:["SOL","BRILHA"]},
+    {e:"🐶", s:["CACHORRO","LATE"]},
+    {e:"🐦", s:["PÁSSARO","VOA"]},
+    {e:"🏃", s:["MENINO","CORRE"]},
+    {e:"🐟", s:["PEIXE","NADA"]},
+    {e:"🌷", s:["FLOR","CRESCE"]},
+    {e:"🚗", s:["CARRO","BUZINA"]},
+    {e:"🐄", s:["VACA","COME"]},
+    {e:"🐵", s:["MACACO","PULA"]}
+  ],
+  3: [
+    {e:"🐱", s:["O","GATO","DORME"]},
+    {e:"🦆", s:["O","PATO","NADA"]},
+    {e:"☀️", s:["O","SOL","BRILHA"]},
+    {e:"🌸", s:["A","FLOR","CRESCE"]},
+    {e:"👶", s:["O","BEBÊ","CHORA"]},
+    {e:"🚗", s:["O","CARRO","ANDA"]},
+    {e:"🐄", s:["A","VACA","COME"]},
+    {e:"🐟", s:["O","PEIXE","NADA"]},
+    {e:"🐶", s:["O","CACHORRO","LATE"]},
+    {e:"🐦", s:["O","PÁSSARO","VOA"]},
+    {e:"⚽", s:["A","BOLA","PULA"]},
+    {e:"🌙", s:["A","LUA","BRILHA"]}
+  ],
+  4: [
+    {e:"🐱", s:["O","GATO","PRETO","DORME"]},
+    {e:"🐶", s:["O","CACHORRO","CORRE","MUITO"]},
+    {e:"☀️", s:["O","SOL","AMARELO","BRILHA"]},
+    {e:"🌸", s:["A","FLOR","CHEIRA","BEM"]},
+    {e:"🦆", s:["O","PATO","NADA","RÁPIDO"]},
+    {e:"🍎", s:["A","MENINA","COME","MAÇÃ"]},
+    {e:"🚗", s:["O","CARRO","AZUL","ANDA"]},
+    {e:"⚽", s:["A","BOLA","PULA","ALTO"]},
+    {e:"🐵", s:["O","MACACO","COME","BANANA"]},
+    {e:"🐟", s:["O","PEIXE","NADA","DEVAGAR"]},
+    {e:"🐄", s:["A","VACA","COME","CAPIM"]},
+    {e:"👶", s:["O","BEBÊ","DORME","BEM"]}
+  ],
+  5: [
+    {e:"🐱", s:["O","GATO","PRETO","DORME","MUITO"]},
+    {e:"⚽", s:["A","BOLA","VERMELHA","PULA","ALTO"]},
+    {e:"🐶", s:["O","CACHORRO","CORRE","NO","PARQUE"]},
+    {e:"🍎", s:["O","MENINO","COME","UMA","MAÇÃ"]},
+    {e:"🧸", s:["A","MENINA","BRINCA","COM","BONECA"]},
+    {e:"🦆", s:["O","PATO","NADA","NO","LAGO"]},
+    {e:"☀️", s:["O","SOL","BRILHA","NO","CÉU"]},
+    {e:"🐵", s:["O","MACACO","COME","UMA","BANANA"]},
+    {e:"🐄", s:["A","VACA","COME","MUITO","CAPIM"]},
+    {e:"🚗", s:["O","CARRO","AZUL","ANDA","RÁPIDO"]}
+  ]
+};
+
+/* palavras distratoras (não usadas como artigo "O/A" para não confundir a ordem) */
+const POOL_W = ["COME","CORRE","PULA","VOA","NADA","DORME","LATE","BRILHA","CRESCE","BUZINA","ANDA","BRINCA","CHEIRA",
+  "CASA","BOLA","GATO","SOL","LUA","AZUL","VERDE","PRETO","VERMELHA","AMARELO","GRANDE","PEQUENO","FELIZ","RÁPIDO","DEVAGAR",
+  "MUITO","POUCO","ALTO","BEM","MAÇÃ","BANANA","CAPIM","CÉU","PARQUE","BONECA","LAGO",
+  "MENINO","MENINA","BEBÊ","PATO","VACA","PEIXE","FLOR","CARRO","MACACO","PÁSSARO","CACHORRO"];
+
+/* ====== ESTADO ====== */
+let level=2, playerName='', score=0;
+let queue=[], qIndex=0, current=null, step=0, locked=false;
+
+/* ====== ÁUDIO (voz natural pt-BR) ====== */
+let ptVoice=null;
+function scoreVoice(v){const n=(v.name||'').toLowerCase(),l=(v.lang||'').toLowerCase();let s=0;
+  if(/pt[-_]br/.test(l))s+=50;else if(l.startsWith('pt'))s+=20;
+  if(n.includes('natural'))s+=35;if(n.includes('google'))s+=28;if(n.includes('luciana'))s+=20;
+  if(/(francisca|thalita|brenda|giovanna|yara)/.test(n))s+=16;if(/(antonio|daniel|felipe|fabio)/.test(n))s+=8;if(n.includes('multilingual'))s+=6;return s;}
+function pickVoice(){if(!('speechSynthesis'in window))return;const vs=speechSynthesis.getVoices();if(!vs.length)return;const pt=vs.filter(v=>/^pt/i.test(v.lang));const pool=pt.length?pt:vs;ptVoice=pool.slice().sort((a,b)=>scoreVoice(b)-scoreVoice(a))[0]||null;}
+if('speechSynthesis'in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;setTimeout(pickVoice,300);}
+let warmed=false;
+function warmUpSpeech(){if(warmed||!('speechSynthesis'in window))return;warmed=true;pickVoice();try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u);}catch(e){}}
+function say(text,rate){if(!('speechSynthesis'in window))return;const speak=()=>{const u=new SpeechSynthesisUtterance(text);u.lang='pt-BR';u.rate=rate||0.95;u.pitch=1.0;u.volume=1;if(ptVoice)u.voice=ptVoice;speechSynthesis.speak(u);};if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(speak,150);}else{speak();}}
+function sentenceText(){ return current ? current.s.join(' ') : ''; }
+function spokenSentence(){ return current ? current.s.map(w=>w.toLowerCase()).join(' ') : ''; }
+function speakSentence(){ if(current) say(spokenSentence(), 0.9); }
+
+let actx=null;
+function beep(f,d,t){try{actx=actx||new(window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain();o.type=t||'sine';o.frequency.value=f;o.connect(g);g.connect(actx.destination);g.gain.setValueAtTime(0.0001,actx.currentTime);g.gain.exponentialRampToValueAtTime(0.2,actx.currentTime+0.01);g.gain.exponentialRampToValueAtTime(0.0001,actx.currentTime+d);o.start();o.stop(actx.currentTime+d);}catch(e){}}
+const okSound=()=>{beep(660,0.12,'triangle');setTimeout(()=>beep(990,0.16,'triangle'),90);};
+const errSound=()=>{beep(180,0.18,'sawtooth');};
+
+/* ====== UTILS ====== */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function currentName(){const el=document.getElementById('playerName');return el?(el.value||'').trim().replace(/\s+/g,' '):'';}
+function askName(){const box=document.querySelector('.name-box'),msg=document.getElementById('nameMsg'),inp=document.getElementById('playerName');if(msg)msg.classList.add('show');if(box){box.classList.remove('ask');void box.offsetWidth;box.classList.add('ask');}if(inp)inp.focus();}
+
+/* ====== FLUXO ====== */
+function startGame(n){
+  const nome=currentName();
+  if(!nome){ askName(); return; }
+  playerName=nome;
+  try{ localStorage.setItem('astrobot_nome', playerName); }catch(e){}
+  warmUpSpeech();
+  level=n; score=0; qIndex=0;
+  queue=shuffle(SENTENCES[n]);
+  document.getElementById('score').textContent=score;
+  document.getElementById('tag').textContent=n;
+  show('game');
+  loadSentence();
+}
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');}
+function goHome(){speechSynthesis&&speechSynthesis.cancel();document.getElementById('celebrate').classList.remove('show');show('home');}
+
+function loadSentence(){
+  if(qIndex>=queue.length){
+    const lastS=current;
+    queue=shuffle(SENTENCES[level]);
+    if(lastS && queue.length>1 && queue[0].s.join(' ')===lastS.s.join(' ')){ queue.push(queue.shift()); }
+    qIndex=0;
+  }
+  current=queue[qIndex];
+  step=0; locked=false;
+
+  document.getElementById('emoji').textContent=current.e;
+  document.getElementById('speech').textContent='Que frase é essa? 🤔';
+  document.getElementById('botGame').classList.remove('happy');
+
+  renderSlots();
+  renderOptions();
+  setTimeout(speakSentence,420);
+}
+
+function renderSlots(){
+  const box=document.getElementById('slots');
+  box.innerHTML='';
+  current.s.forEach((w,i)=>{
+    const d=document.createElement('div');
+    d.className='slot'+(i===step?' next':'');
+    d.id='slot'+i;
+    box.appendChild(d);
+  });
+}
+function renderOptions(){
+  const box=document.getElementById('options');
+  box.innerHTML='';
+  const distract=shuffle(POOL_W.filter(p=>!current.s.includes(p))).slice(0,2);
+  const tokens=shuffle([...current.s, ...distract]);
+  tokens.forEach(tok=>{
+    const b=document.createElement('button');
+    b.className='word'; b.textContent=tok;
+    b.onclick=()=>onWord(tok,b);
+    box.appendChild(b);
+  });
+}
+
+function onWord(tok,btn){
+  if(locked) return;
+  const needed=current.s[step];
+  if(tok===needed){
+    btn.classList.add('used');
+    const slot=document.getElementById('slot'+step);
+    slot.textContent=tok;
+    slot.classList.remove('next');
+    slot.classList.add('filled');
+    step++;
+    okSound();
+    if(step<current.s.length){ document.getElementById('slot'+step).classList.add('next'); }
+    else { sentenceComplete(); }
+  } else {
+    errSound();
+    btn.classList.add('wrong');
+    document.getElementById('speech').textContent='Quase! Qual vem agora? 😉';
+    setTimeout(()=>btn.classList.remove('wrong'),450);
+  }
+}
+
+function sentenceComplete(){
+  locked=true;
+  score++;
+  document.getElementById('score').textContent=score;
+  document.getElementById('botGame').classList.add('happy');
+  document.getElementById('speech').textContent='Você montou a frase! 🌟';
+  document.getElementById('wordDone').textContent=sentenceText();
+
+  const nm=playerName, line=document.getElementById('praiseLine');
+  line.textContent='';
+  if(nm){ line.append('🎉 Parabéns, '); const b=document.createElement('b'); b.textContent=nm; line.append(b); line.append('! 🎉'); }
+  else { line.textContent='🎉 Parabéns! 🎉'; }
+
+  document.getElementById('celebrate').classList.add('show');
+  const cb=document.getElementById('botCelebrate');
+  if(cb){ cb.classList.remove('happy'); void cb.offsetWidth; cb.classList.add('happy'); }
+  launchConfetti();
+
+  say(spokenSentence()+'. '+(nm?('Parabéns, '+nm+'!'):'Parabéns!'), 0.95);
+}
+
+function nextSentence(){ document.getElementById('celebrate').classList.remove('show'); qIndex++; loadSentence(); }
+
+function launchConfetti(){
+  const cel=document.getElementById('celebrate');
+  const e=['⭐','✨','🌟','💫','🚀','🪐','📖'];
+  for(let i=0;i<26;i++){const c=document.createElement('div');c.className='confetti';c.textContent=e[Math.floor(Math.random()*e.length)];c.style.left=Math.random()*100+'vw';c.style.fontSize=(20+Math.random()*26)+'px';c.style.animationDuration=(1.8+Math.random()*1.6)+'s';c.style.animationDelay=(Math.random()*0.5)+'s';cel.appendChild(c);setTimeout(()=>c.remove(),3600);}
+}
+
+/* estrelas de fundo */
+(function makeStars(){const box=document.getElementById('stars');for(let i=0;i<70;i++){const s=document.createElement('span');const sz=Math.random()*2.6+1;s.style.width=s.style.height=sz+'px';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=(Math.random()*3)+'s';box.appendChild(s);}})();
+
+/* nome do jogador */
+(function loadName(){try{const saved=localStorage.getItem('astrobot_nome');if(saved){const el=document.getElementById('playerName');if(el)el.value=saved;}}catch(e){}})();
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='playerName'){const m=document.getElementById('nameMsg');if(m)m.classList.remove('show');}});
+</script>
+</body>
+</html>
