@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>AstroSílabas — Aventura Espacial de Alfabetização 🚀</title>
+<meta name="description" content="AstroSílabas: jogo de alfabetização infantil com sílabas e o Astro Bot. Jogue com 2, 3 ou 4 sílabas." />
+<meta name="theme-color" content="#0a0e2e" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMmEzMzhhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGEwZTJlIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJoZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Q2ZTBlZiIvPjwvbGluZWFyR3JhZGllbnQ+CjxyYWRpYWxHcmFkaWVudCBpZD0iZXllIiBjeD0iNDAlIiBjeT0iMzUlIiByPSI3MCUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2Q4ZjhmZiIvPjxzdG9wIG9mZnNldD0iNDUlIiBzdG9wLWNvbG9yPSIjNWZlMGZmIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTZiNmVlIi8+PC9yYWRpYWxHcmFkaWVudD4KPC9kZWZzPgo8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNSIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMTEiIGN5PSIxMyIgcj0iMS42IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTQiIGN5PSIxMSIgcj0iMS4zIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTEiIGN5PSI0NSIgcj0iMS4yIiBmaWxsPSIjYmZlOWZmIi8+PGNpcmNsZSBjeD0iMTMiIGN5PSI0OSIgcj0iMS4yIiBmaWxsPSIjZmZmIi8+CjxwYXRoIGQ9Ik0xNiAzMSBDMTYgMTkgMjMgMTIgMzIgMTIgQzQxIDEyIDQ4IDE5IDQ4IDMxIEw0OCA0MCBDNDggNDggNDEgNTIgMzIgNTIgQzIzIDUyIDE2IDQ4IDE2IDQwIFoiIGZpbGw9InVybCgjaGQpIiBzdHJva2U9IiNiY2QwZmYiIHN0cm9rZS13aWR0aD0iMC42Ii8+CjxyZWN0IHg9IjI0IiB5PSI1MCIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjIuNCIgZmlsbD0iI2NkZDhlYyIvPjxyZWN0IHg9IjM0IiB5PSI1MCIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjIuNCIgZmlsbD0iI2NkZDhlYyIvPgo8cmVjdCB4PSIyMCIgeT0iMjQiIHdpZHRoPSIyNCIgaGVpZ2h0PSIxNyIgcng9IjguNSIgZmlsbD0iIzBjMTAyMCIvPgo8cmVjdCB4PSIyMiIgeT0iMjYiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiByeD0iMi41IiBmaWxsPSIjMWIyMTM4IiBvcGFjaXR5PSIwLjYiLz4KPGNpcmNsZSBjeD0iMjcuNSIgY3k9IjMyLjciIHI9IjQuMiIgZmlsbD0idXJsKCNleWUpIi8+PGNpcmNsZSBjeD0iMzYuNSIgY3k9IjMyLjciIHI9IjQuMiIgZmlsbD0idXJsKCNleWUpIi8+CjxjaXJjbGUgY3g9IjI2LjIiIGN5PSIzMS4yIiByPSIxLjEiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzNS4yIiBjeT0iMzEuMiIgcj0iMS4xIiBmaWxsPSIjZmZmIi8+Cjwvc3ZnPgo=" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --space-1:#0a0e2e;
+    --space-2:#161b54;
+    --space-3:#232a78;
+    --cyan:#2be3ff;
+    --cyan-deep:#13b8e8;
+    --blue:#2b7cff;
+    --blue-deep:#1759d8;
+    --white:#ffffff;
+    --pink:#ff6fae;
+    --yellow:#ffd34a;
+    --green:#36e07a;
+    --green-deep:#1eae57;
+    --red:#ff6b6b;
+    --slot:#0c1340;
+    --font:'Fredoka','Baloo 2',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html,body{min-height:100%;}
+  body{
+    font-family:var(--font);
+    color:var(--white);
+    background:radial-gradient(circle at 20% 15%,#26307e 0%,var(--space-2) 35%,var(--space-1) 100%);
+    background-attachment:fixed;
+    overflow-x:hidden;          /* rolagem vertical liberada como rede de segurança */
+    position:relative;
+    min-height:100dvh;
+  }
+  /* estrelas de fundo */
+  .stars{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+  .stars span{position:absolute;background:#fff;border-radius:50%;opacity:.8;animation:twinkle 3s infinite ease-in-out;}
+  @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8);}50%{opacity:1;transform:scale(1.25);}}
+  .planet{position:fixed;border-radius:50%;z-index:0;filter:blur(.3px);opacity:.85;pointer-events:none;}
+  #p1{width:130px;height:130px;right:-30px;top:8%;background:radial-gradient(circle at 35% 30%,#7be0ff,#2b7cff 60%,#173a9e);box-shadow:0 0 40px rgba(43,124,255,.5);}
+  #p2{width:70px;height:70px;left:-15px;bottom:12%;background:radial-gradient(circle at 35% 30%,#ffd6f0,#ff6fae 60%,#c23c84);box-shadow:0 0 30px rgba(255,111,174,.5);}
+
+  .app{position:relative;z-index:2;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(10px,2.2vh,18px) clamp(10px,3vw,18px);}
+
+  /* ====== TELA INICIAL ====== */
+  .screen{width:100%;max-width:760px;display:none;flex-direction:column;align-items:center;}
+  .screen.active{display:flex;animation:fadeIn .45s ease both;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+
+  .title{font-family:'Baloo 2',var(--font);font-weight:800;text-align:center;line-height:1.05;
+    font-size:clamp(34px,8vw,62px);letter-spacing:.5px;
+    background:linear-gradient(180deg,#fff,#bfe9ff);-webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 4px 0 rgba(20,30,90,.35);}
+  .subtitle{font-size:clamp(15px,3.6vw,20px);color:#bcd0ff;margin-top:6px;text-align:center;font-weight:500;}
+
+  /* campo de nome (início do jogo) */
+  .name-box{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:clamp(16px,3vh,26px);width:100%;}
+  .name-box label{font-size:clamp(15px,3.6vw,18px);color:#cfe0ff;font-weight:600;}
+  .name-box input{font-family:var(--font);font-weight:700;font-size:clamp(18px,4.5vw,22px);text-align:center;color:#10204e;
+    width:min(320px,90%);padding:12px 18px;border-radius:18px;border:3px solid rgba(255,255,255,.5);
+    background:linear-gradient(180deg,#ffffff,#eaf1ff);box-shadow:0 6px 0 rgba(0,0,0,.18),inset 0 2px 4px #fff;outline:none;transition:border-color .15s,box-shadow .15s;}
+  .name-box input::placeholder{color:#8aa0c8;font-weight:600;}
+  .name-box input:focus{border-color:var(--yellow);box-shadow:0 0 0 4px rgba(255,211,74,.3),0 6px 0 rgba(0,0,0,.18);}
+  .name-msg{font-size:13px;color:var(--yellow);font-weight:600;height:0;opacity:0;overflow:hidden;transition:opacity .2s;}
+  .name-msg.show{height:auto;opacity:1;}
+  .name-box.ask input{border-color:var(--yellow);animation:shake .4s;}
+
+  .levels{display:flex;gap:clamp(10px,2.4vw,18px);flex-wrap:wrap;justify-content:center;margin-top:clamp(20px,4vh,34px);width:100%;}
+  .level-btn{
+    flex:1 1 0;min-width:96px;max-width:220px;min-height:clamp(118px,21vh,156px);border:none;cursor:pointer;color:#fff;
+    border-radius:28px;padding:clamp(14px,2.4vh,22px) clamp(8px,2vw,16px);font-family:var(--font);font-weight:600;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(4px,1.2vh,8px);
+    background:linear-gradient(160deg,var(--blue),var(--blue-deep));
+    box-shadow:0 10px 0 var(--blue-deep),0 16px 26px rgba(0,0,0,.35),inset 0 2px 6px rgba(255,255,255,.35);
+    transition:transform .12s ease,box-shadow .12s ease;
+  }
+  .level-btn .num{font-family:'Baloo 2',var(--font);font-weight:800;font-size:clamp(38px,8.5vw,54px);line-height:1;text-shadow:0 3px 0 rgba(0,0,0,.18);}
+  .level-btn .lbl{font-size:clamp(14px,3.4vw,19px);font-weight:600;}
+  .level-btn .dots{font-size:clamp(16px,3.6vw,22px);letter-spacing:3px;opacity:.95;}
+  .level-btn:nth-child(2){background:linear-gradient(160deg,#9b6bff,#6c34d8);box-shadow:0 10px 0 #5a23c4,0 16px 26px rgba(0,0,0,.35),inset 0 2px 6px rgba(255,255,255,.35);}
+  .level-btn:nth-child(3){background:linear-gradient(160deg,#ff8bbf,#e8478f);box-shadow:0 10px 0 #c8336f,0 16px 26px rgba(0,0,0,.35),inset 0 2px 6px rgba(255,255,255,.35);}
+  .level-btn:active{transform:translateY(7px);box-shadow:0 3px 0 var(--blue-deep),0 6px 14px rgba(0,0,0,.3),inset 0 2px 6px rgba(255,255,255,.35);}
+  .level-btn:nth-child(2):active{box-shadow:0 3px 0 #5a23c4,0 6px 14px rgba(0,0,0,.3);}
+  .level-btn:nth-child(3):active{box-shadow:0 3px 0 #c8336f,0 6px 14px rgba(0,0,0,.3);}
+
+  .hint{margin-top:clamp(16px,3vh,26px);font-size:clamp(12.5px,3.2vw,14px);color:#9fb2e8;text-align:center;max-width:440px;line-height:1.5;}
+
+  /* ====== ASTRO BOT (mais fiel ao personagem) ====== */
+  .astro{width:140px;height:152px;position:relative;filter:drop-shadow(0 14px 16px rgba(0,0,0,.45));animation:astroFloat 3.6s ease-in-out infinite;}
+  @keyframes astroFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+
+  /* braços */
+  .astro .arm{position:absolute;top:66px;width:20px;height:44px;border-radius:12px;z-index:1;
+    background:linear-gradient(160deg,#ffffff,#d9e2f1);
+    box-shadow:inset 0 3px 4px #fff,inset 0 -5px 7px rgba(140,160,200,.5),0 3px 5px rgba(0,0,0,.25);}
+  .astro .arm::after{content:"";position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);width:23px;height:21px;border-radius:50%;
+    background:radial-gradient(circle at 40% 32%,#6aa8ff,#1e5fd8);box-shadow:0 2px 4px rgba(0,0,0,.3);}
+  .astro .arm.l{left:1px;transform:rotate(15deg);}
+  .astro .arm.r{right:1px;transform:rotate(-15deg);}
+
+  /* pés */
+  .astro .foot{position:absolute;bottom:0;width:40px;height:26px;z-index:1;
+    background:linear-gradient(180deg,#f0f4fc 0%,#cdd8ec 55%,#a6b6d6 100%);
+    box-shadow:inset 0 3px 4px #fff,0 5px 7px rgba(0,0,0,.3);}
+  .astro .foot.l{left:22px;border-radius:14px 9px 16px 18px;transform:rotate(-4deg);}
+  .astro .foot.r{right:22px;border-radius:9px 14px 18px 16px;transform:rotate(4deg);}
+
+  /* corpo/cabeça branca brilhante */
+  .astro .body{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:122px;height:120px;z-index:2;
+    background:linear-gradient(155deg,#ffffff 0%,#f2f6fc 48%,#d6e0ef 100%);
+    border-radius:48% 48% 44% 44%/55% 55% 46% 46%;
+    box-shadow:inset 0 10px 14px rgba(255,255,255,.95),inset 0 -16px 26px rgba(150,170,210,.5),inset 0 0 0 1px rgba(255,255,255,.55),0 10px 16px rgba(0,0,0,.22);}
+  .astro .gloss{position:absolute;top:10px;left:18px;width:44px;height:28px;border-radius:50%;transform:rotate(-20deg);filter:blur(2px);
+    background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,0));}
+
+  /* tela preta do rosto */
+  .astro .face{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:97px;height:73px;border-radius:46px;z-index:3;
+    display:flex;align-items:center;justify-content:center;gap:16px;
+    background:radial-gradient(115% 120% at 50% 26%,#3a4163 0%,#10131f 55%,#04050b 100%);
+    box-shadow:inset 0 -7px 13px #000,inset 0 5px 11px rgba(95,110,160,.5),0 4px 9px rgba(0,0,0,.4);}
+  .astro .face::before{content:"";position:absolute;top:6px;left:13px;right:13px;height:19px;border-radius:40px;
+    background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,0));}
+
+  /* olhos grandes ciano brilhantes */
+  .astro .eye{position:relative;width:27px;height:27px;border-radius:50%;
+    background:radial-gradient(circle at 38% 32%,#d8f8ff 0%,#5fe0ff 40%,#16b6ee 100%);
+    box-shadow:0 0 14px rgba(70,215,255,.95),0 0 28px rgba(70,215,255,.5),inset 0 -3px 6px rgba(8,90,140,.6);
+    animation:astroBlink 4.6s infinite;}
+  .astro .eye .spark{position:absolute;top:5px;left:6px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.95;}
+  @keyframes astroBlink{0%,93%,100%{transform:scaleY(1);}96%{transform:scaleY(.12);}}
+
+  .astro.happy{animation:astroHop .6s ease;}
+  .astro.happy .eye{height:13px;border-radius:0 0 16px 16px;animation:none;}
+  .astro.happy .eye .spark{opacity:0;}
+  @keyframes astroHop{0%,100%{transform:translateY(0) rotate(0);}30%{transform:translateY(-18px) rotate(-5deg);}62%{transform:translateY(-7px) rotate(4deg);}}
+
+  /* ====== TELA DE JOGO ====== */
+  .topbar{width:100%;max-width:760px;display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+  .icon-btn{width:50px;height:50px;border:none;border-radius:16px;cursor:pointer;font-size:24px;display:flex;align-items:center;justify-content:center;
+    background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.18);transition:transform .1s,background .15s;}
+  .icon-btn:active{transform:scale(.9);}
+  .icon-btn:hover{background:rgba(255,255,255,.22);}
+  .progress{font-weight:600;font-size:15px;color:#cfe0ff;background:rgba(255,255,255,.1);padding:8px 16px;border-radius:30px;display:flex;align-items:center;gap:8px;}
+  .progress b{color:var(--yellow);}
+
+  .stage{width:100%;max-width:540px;display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.2vh,16px);}
+  .bot-row{display:flex;align-items:flex-end;justify-content:center;}
+  .speech{position:relative;background:#fff;color:#1a2350;font-weight:600;padding:10px 16px;border-radius:18px;font-size:15px;margin-left:-6px;margin-bottom:34px;max-width:200px;box-shadow:0 6px 14px rgba(0,0,0,.25);}
+  .speech::after{content:"";position:absolute;left:-9px;bottom:14px;border:8px solid transparent;border-right-color:#fff;}
+
+  .image-card{position:relative;width:100%;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06));
+    border:2px solid rgba(255,255,255,.22);border-radius:30px;padding:clamp(12px,2.4vh,18px);display:flex;flex-direction:column;align-items:center;gap:6px;
+    box-shadow:0 14px 30px rgba(0,0,0,.3),inset 0 2px 8px rgba(255,255,255,.18);}
+  .emoji{font-size:clamp(58px,min(24vw,19vh),132px);line-height:1;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35));animation:floaty 3.4s ease-in-out infinite;}
+  @keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  .speak-btn{display:flex;align-items:center;gap:8px;border:none;cursor:pointer;font-family:var(--font);font-weight:600;font-size:16px;color:#0a1440;
+    background:linear-gradient(180deg,#ffe27a,var(--yellow));padding:10px 20px;border-radius:30px;box-shadow:0 6px 0 #d9a91f,0 10px 16px rgba(0,0,0,.25);transition:transform .1s,box-shadow .1s;}
+  .speak-btn:active{transform:translateY(4px);box-shadow:0 2px 0 #d9a91f;}
+
+  /* slots */
+  .slots{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;min-height:62px;}
+  .slot{min-width:70px;height:60px;border-radius:16px;border:3px dashed rgba(255,255,255,.4);background:rgba(8,14,55,.5);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;color:#fff;padding:0 12px;transition:.18s;}
+  .slot.next{border-style:solid;border-color:var(--yellow);box-shadow:0 0 0 4px rgba(255,211,74,.25),0 0 16px rgba(255,211,74,.4);animation:pulse 1.3s infinite;}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,211,74,.2),0 0 12px rgba(255,211,74,.35);}50%{box-shadow:0 0 0 7px rgba(255,211,74,.32),0 0 22px rgba(255,211,74,.6);}}
+  .slot.filled{border-style:solid;border-color:transparent;background:linear-gradient(160deg,var(--green),var(--green-deep));box-shadow:0 6px 0 #169349,0 8px 14px rgba(0,0,0,.25);animation:pop .3s ease;}
+  @keyframes pop{0%{transform:scale(.4);}70%{transform:scale(1.12);}100%{transform:scale(1);}}
+
+  /* opções de sílabas */
+  .options{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:4px;}
+  .syl{min-width:84px;height:72px;border:none;cursor:pointer;border-radius:20px;font-family:var(--font);font-weight:700;font-size:28px;color:#0a1440;padding:0 18px;
+    background:linear-gradient(180deg,#ffffff,#d6e4ff);box-shadow:0 7px 0 #9fb6e6,0 12px 18px rgba(0,0,0,.28),inset 0 2px 4px #fff;
+    transition:transform .1s,box-shadow .1s,opacity .2s;}
+  .syl:hover{transform:translateY(-3px);}
+  .syl:active{transform:translateY(4px);box-shadow:0 3px 0 #9fb6e6;}
+  .syl.used{opacity:.28;pointer-events:none;transform:scale(.92);filter:grayscale(.4);}
+  .syl.wrong{animation:shake .4s;background:linear-gradient(180deg,#ffd0d0,#ff9b9b);box-shadow:0 7px 0 #d65a5a;}
+  @keyframes shake{0%,100%{transform:translateX(0);}20%{transform:translateX(-9px);}40%{transform:translateX(9px);}60%{transform:translateX(-6px);}80%{transform:translateX(6px);}}
+
+  /* celebração */
+  .celebrate{position:fixed;inset:0;z-index:30;display:none;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.4vh,18px);padding:16px;overflow-y:auto;
+    background:radial-gradient(circle at 50% 40%,rgba(20,30,90,.55),rgba(8,12,40,.82));backdrop-filter:blur(3px);}
+  .celebrate.show{display:flex;animation:fadeIn .3s ease;}
+  .celebrate .word-done{font-family:'Baloo 2',var(--font);font-weight:800;font-size:clamp(40px,11vw,82px);
+    background:linear-gradient(180deg,#fff,#ffe27a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 5px 0 rgba(0,0,0,.25);}
+  .celebrate .praise{font-size:clamp(24px,6vw,40px);font-weight:700;color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.4);}
+  .celebrate .praise b{color:var(--yellow);}
+  .next-btn{border:none;cursor:pointer;font-family:var(--font);font-weight:700;font-size:22px;color:#06351c;
+    background:linear-gradient(180deg,#5cf39a,var(--green));padding:16px 38px;border-radius:30px;display:flex;align-items:center;gap:10px;
+    box-shadow:0 8px 0 var(--green-deep),0 14px 22px rgba(0,0,0,.3);transition:transform .1s,box-shadow .1s;margin-top:8px;}
+  .next-btn:active{transform:translateY(5px);box-shadow:0 3px 0 var(--green-deep);}
+  .confetti{position:absolute;top:-40px;font-size:30px;animation:fall linear forwards;pointer-events:none;}
+  @keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.9;}}
+
+  /* ===== celulares estreitos ===== */
+  @media (max-width:430px){
+    .syl{min-width:64px;height:60px;font-size:23px;padding:0 12px;border-radius:18px;}
+    .slot{min-width:58px;height:52px;font-size:20px;}
+    .options{gap:10px;}
+    .slots{gap:8px;min-height:54px;}
+    .speech{max-width:140px;font-size:13px;margin-bottom:30px;}
+    .icon-btn{width:44px;height:44px;font-size:20px;border-radius:14px;}
+    .progress{font-size:12.5px;padding:6px 12px;gap:4px;}
+  }
+  @media (max-width:360px){
+    .astro{zoom:.84;}
+    .syl{min-width:56px;height:56px;font-size:21px;padding:0 10px;}
+    .speak-btn{font-size:14px;padding:9px 16px;}
+  }
+
+  /* ===== telas baixas em paisagem (celular deitado) → 2 colunas ===== */
+  @media (orientation:landscape) and (max-height:640px){
+    .app{justify-content:flex-start;padding:10px 16px;}
+    .topbar{margin-bottom:4px;}
+    .stage{max-width:1000px;display:grid;align-items:center;gap:8px clamp(18px,4vw,40px);
+      grid-template-columns:minmax(190px,0.85fr) minmax(0,1.15fr);
+      grid-template-areas:"bot slots" "image options";}
+    .bot-row{grid-area:bot;justify-content:flex-start;align-items:center;}
+    .image-card{grid-area:image;align-self:start;width:100%;}
+    .slots{grid-area:slots;align-self:end;}
+    .options{grid-area:options;align-self:start;}
+    .astro{zoom:.62;}
+    .emoji{font-size:clamp(46px,30vh,104px);}
+    .image-card{padding:10px;}
+    .speech{margin-bottom:14px;max-width:160px;}
+    .syl{height:58px;min-width:62px;font-size:22px;}
+    .slot{height:50px;min-width:56px;font-size:19px;}
+    .celebrate{gap:6px;}
+    .celebrate .astro{zoom:.55;}
+  }
+
+  /* ===== retrato em telas baixas (celular pequeno em pé) ===== */
+  @media (orientation:portrait) and (max-height:680px){
+    .bot-row .astro{zoom:.8;}
+    .stage{gap:9px;}
+  }
+</style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="planet" id="p1"></div>
+  <div class="planet" id="p2"></div>
+
+  <div class="app">
+
+    <!-- TELA INICIAL -->
+    <section class="screen active" id="home">
+      <div class="astro" aria-hidden="true">
+        <div class="arm l"></div>
+        <div class="arm r"></div>
+        <div class="body">
+          <div class="gloss"></div>
+          <div class="face">
+            <div class="eye l"><span class="spark"></span></div>
+            <div class="eye r"><span class="spark"></span></div>
+          </div>
+        </div>
+        <div class="foot l"></div>
+        <div class="foot r"></div>
+      </div>
+      <h1 class="title">AstroSílabas</h1>
+      <p class="subtitle">🚀 A aventura espacial de alfabetização</p>
+
+      <div class="name-box">
+        <label for="playerName">👾 Quem vai jogar hoje?</label>
+        <input id="playerName" type="text" maxlength="16" placeholder="Digite o nome" autocomplete="off" />
+        <span class="name-msg" id="nameMsg">Escreva o nome para começar 🚀</span>
+      </div>
+
+      <div class="levels">
+        <button class="level-btn" onclick="startGame(2)">
+          <span class="num">2</span>
+          <span class="lbl">sílabas</span>
+          <span class="dots">● ●</span>
+        </button>
+        <button class="level-btn" onclick="startGame(3)">
+          <span class="num">3</span>
+          <span class="lbl">sílabas</span>
+          <span class="dots">● ● ●</span>
+        </button>
+        <button class="level-btn" onclick="startGame(4)">
+          <span class="num">4</span>
+          <span class="lbl">sílabas</span>
+          <span class="dots">● ● ● ●</span>
+        </button>
+      </div>
+      <p class="hint">Escolha o nível! O Astro Bot mostra uma figura, fala o nome dela e você monta a palavra clicando nas sílabas certinhas. 🌟</p>
+    </section>
+
+    <!-- TELA DE JOGO -->
+    <section class="screen" id="game">
+      <div class="topbar">
+        <button class="icon-btn" onclick="goHome()" title="Voltar">🏠</button>
+        <div class="progress">⭐ <b id="score">0</b> acertos &nbsp;•&nbsp; <span id="levelTag">2</span> sílabas</div>
+        <button class="icon-btn" onclick="speakWord()" title="Ouvir de novo">🔊</button>
+      </div>
+
+      <div class="stage">
+        <div class="bot-row">
+          <div class="astro" id="botGame" aria-hidden="true">
+            <div class="arm l"></div>
+            <div class="arm r"></div>
+            <div class="body">
+              <div class="gloss"></div>
+              <div class="face">
+                <div class="eye l"><span class="spark"></span></div>
+                <div class="eye r"><span class="spark"></span></div>
+              </div>
+            </div>
+            <div class="foot l"></div>
+            <div class="foot r"></div>
+          </div>
+          <div class="speech" id="speech">Que figura é essa?</div>
+        </div>
+
+        <div class="image-card">
+          <div class="emoji" id="emoji">🚀</div>
+          <button class="speak-btn" onclick="speakWord()">🔊 Ouvir o nome</button>
+        </div>
+
+        <div class="slots" id="slots"></div>
+        <div class="options" id="options"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CELEBRAÇÃO -->
+  <div class="celebrate" id="celebrate">
+    <div class="astro happy" id="botCelebrate" aria-hidden="true">
+      <div class="arm l"></div>
+      <div class="arm r"></div>
+      <div class="body">
+        <div class="gloss"></div>
+        <div class="face">
+          <div class="eye l"><span class="spark"></span></div>
+          <div class="eye r"><span class="spark"></span></div>
+        </div>
+      </div>
+      <div class="foot l"></div>
+      <div class="foot r"></div>
+    </div>
+    <div class="word-done" id="wordDone">BOLA</div>
+    <div class="praise" id="praiseLine">🎉 Parabéns! 🎉</div>
+    <button class="next-btn" onclick="nextWord()">Próxima figura 🚀</button>
+  </div>
+
+<script>
+/* ============== DADOS: PALAVRAS POR NÍVEL ============== */
+const WORDS = {
+  2: [
+    {w:"BOLA",   e:"🏀", s:["BO","LA"]},
+    {w:"GATO",   e:"🐱", s:["GA","TO"]},
+    {w:"PATO",   e:"🦆", s:["PA","TO"]},
+    {w:"CASA",   e:"🏠", s:["CA","SA"]},
+    {w:"BOLO",   e:"🎂", s:["BO","LO"]},
+    {w:"DADO",   e:"🎲", s:["DA","DO"]},
+    {w:"SAPO",   e:"🐸", s:["SA","PO"]},
+    {w:"VACA",   e:"🐄", s:["VA","CA"]},
+    {w:"LUA",    e:"🌙", s:["LU","A"]},
+    {w:"ROBÔ",   e:"🤖", s:["RO","BÔ"]},
+    {w:"FOCA",   e:"🦭", s:["FO","CA"]},
+    {w:"PEIXE",  e:"🐟", s:["PEI","XE"]},
+    {w:"OVO", e:"🥚", s:["O","VO"]},
+    {w:"UVA", e:"🍇", s:["U","VA"]},
+    {w:"PIPA", e:"🪁", s:["PI","PA"]},
+    {w:"RATO", e:"🐀", s:["RA","TO"]},
+    {w:"ROSA", e:"🌹", s:["RO","SA"]},
+    {w:"SINO", e:"🔔", s:["SI","NO"]},
+    {w:"SUCO", e:"🧃", s:["SU","CO"]},
+    {w:"URSO", e:"🐻", s:["UR","SO"]},
+    {w:"VELA", e:"🕯️", s:["VE","LA"]},
+    {w:"CARRO", e:"🚗", s:["CAR","RO"]},
+    {w:"LEÃO", e:"🦁", s:["LE","ÃO"]},
+    {w:"ZEBRA", e:"🦓", s:["ZE","BRA"]},
+    {w:"COBRA", e:"🐍", s:["CO","BRA"]},
+    {w:"COCO", e:"🥥", s:["CO","CO"]},
+    {w:"BARCO", e:"⛵", s:["BAR","CO"]},
+    {w:"CHAVE", e:"🔑", s:["CHA","VE"]},
+    {w:"LÁPIS", e:"✏️", s:["LÁ","PIS"]},
+    {w:"ANEL", e:"💍", s:["A","NEL"]},
+    {w:"PINGUIM", e:"🐧", s:["PIN","GUIM"]}
+  ],
+  3: [
+    {w:"FOGUETE", e:"🚀", s:["FO","GUE","TE"]},
+    {w:"PLANETA", e:"🪐", s:["PLA","NE","TA"]},
+    {w:"ESTRELA", e:"⭐", s:["ES","TRE","LA"]},
+    {w:"BANANA",  e:"🍌", s:["BA","NA","NA"]},
+    {w:"CAVALO",  e:"🐴", s:["CA","VA","LO"]},
+    {w:"SAPATO",  e:"👞", s:["SA","PA","TO"]},
+    {w:"TOMATE",  e:"🍅", s:["TO","MA","TE"]},
+    {w:"BONECA",  e:"🧸", s:["BO","NE","CA"]},
+    {w:"ABELHA",  e:"🐝", s:["A","BE","LHA"]},
+    {w:"MENINO",  e:"👦", s:["ME","NI","NO"]},
+    {w:"COMETA", e:"☄️", s:["CO","ME","TA"]},
+    {w:"MACACO", e:"🐵", s:["MA","CA","CO"]},
+    {w:"GIRAFA", e:"🦒", s:["GI","RA","FA"]},
+    {w:"PANELA", e:"🍳", s:["PA","NE","LA"]},
+    {w:"JANELA", e:"🪟", s:["JA","NE","LA"]},
+    {w:"CADEIRA", e:"🪑", s:["CA","DEI","RA"]},
+    {w:"TESOURA", e:"✂️", s:["TE","SOU","RA"]},
+    {w:"MARTELO", e:"🔨", s:["MAR","TE","LO"]},
+    {w:"CAMELO", e:"🐫", s:["CA","ME","LO"]},
+    {w:"PIPOCA", e:"🍿", s:["PI","PO","CA"]},
+    {w:"SORVETE", e:"🍦", s:["SOR","VE","TE"]},
+    {w:"CENOURA", e:"🥕", s:["CE","NOU","RA"]},
+    {w:"BATATA", e:"🥔", s:["BA","TA","TA"]},
+    {w:"COELHO", e:"🐰", s:["CO","E","LHO"]},
+    {w:"MORANGO", e:"🍓", s:["MO","RAN","GO"]},
+    {w:"CASTELO", e:"🏰", s:["CAS","TE","LO"]},
+    {w:"JACARÉ", e:"🐊", s:["JA","CA","RÉ"]},
+    {w:"TUBARÃO", e:"🦈", s:["TU","BA","RÃO"]},
+    {w:"FORMIGA", e:"🐜", s:["FOR","MI","GA"]},
+    {w:"FANTASMA", e:"👻", s:["FAN","TAS","MA"]},
+    {w:"PRESENTE", e:"🎁", s:["PRE","SEN","TE"]},
+    {w:"GALINHA", e:"🐔", s:["GA","LI","NHA"]},
+    {w:"LARANJA", e:"🍊", s:["LA","RAN","JA"]},
+    {w:"SEREIA", e:"🧜", s:["SE","REI","A"]},
+    {w:"CARACOL", e:"🐌", s:["CA","RA","COL"]},
+    {w:"ESQUILO", e:"🐿️", s:["ES","QUI","LO"]}
+  ],
+  4: [
+    {w:"ASTRONAUTA", e:"👨‍🚀", s:["AS","TRO","NAU","TA"]},
+    {w:"BORBOLETA",  e:"🦋", s:["BOR","BO","LE","TA"]},
+    {w:"ELEFANTE",   e:"🐘", s:["E","LE","FAN","TE"]},
+    {w:"ABACAXI",    e:"🍍", s:["A","BA","CA","XI"]},
+    {w:"CHOCOLATE",  e:"🍫", s:["CHO","CO","LA","TE"]},
+    {w:"DINOSSAURO", e:"🦕", s:["DI","NOS","SAU","RO"]},
+    {w:"BICICLETA",  e:"🚲", s:["BI","CI","CLE","TA"]},
+    {w:"TARTARUGA",  e:"🐢", s:["TAR","TA","RU","GA"]},
+    {w:"MELANCIA",   e:"🍉", s:["ME","LAN","CI","A"]},
+    {w:"TELEFONE",   e:"📞", s:["TE","LE","FO","NE"]},
+    {w:"ABACATE", e:"🥑", s:["A","BA","CA","TE"]},
+    {w:"JOANINHA", e:"🐞", s:["JO","A","NI","NHA"]},
+    {w:"ABÓBORA", e:"🎃", s:["A","BÓ","BO","RA"]},
+    {w:"COMPUTADOR", e:"💻", s:["COM","PU","TA","DOR"]},
+    {w:"LAGARTIXA", e:"🦎", s:["LA","GAR","TI","XA"]},
+    {w:"MARGARIDA", e:"🌼", s:["MAR","GA","RI","DA"]},
+    {w:"PIRULITO", e:"🍭", s:["PI","RU","LI","TO"]},
+    {w:"PASSARINHO", e:"🐦", s:["PAS","SA","RI","NHO"]},
+    {w:"TELEVISÃO", e:"📺", s:["TE","LE","VI","SÃO"]},
+    {w:"BERINJELA", e:"🍆", s:["BE","RIN","JE","LA"]},
+    {w:"CROCODILO", e:"🐊", s:["CRO","CO","DI","LO"]}
+  ]
+};
+
+/* sílabas distratoras (para completar +2 opções) */
+const POOL = ["BO","LA","TO","PA","CA","SA","GA","NE","MA","RO","LU","VE","TE","MI","DO","BE","FO","PE","NA","CO","RA","TA","LE","NO","VI","JA","ME","GU","DI","SU","MU","PI","SE","LO","FE","RE","CI","DE","VO","NI","MO","BA","GO","ZU","CHO","NU","PO","SI","FA","RU","GUE","TI","CU","LI","JE","XI","VA","ZE","DA","BAR","CAR","DEI","SOU","NHO","NHA","RAN","FAN","CLE","NAU","TRO","BRA"];
+
+/* ============== ESTADO ============== */
+let level = 2;
+let playerName = "";     // nome da criança (personaliza o "Parabéns")
+let score = 0;
+let queue = [];          // palavras embaralhadas do nível
+let qIndex = 0;
+let current = null;      // palavra atual
+let step = 0;            // próxima sílaba a preencher
+let locked = false;      // trava cliques durante celebração
+
+/* ============== ÁUDIO (Web Speech pt-BR — voz mais natural) ============== */
+let ptVoice = null;
+/* pontua cada voz para escolher a mais natural disponível */
+function scoreVoice(v){
+  const n=(v.name||'').toLowerCase(), lang=(v.lang||'').toLowerCase();
+  let s=0;
+  if(/pt[-_]br/.test(lang)) s+=50; else if(lang.startsWith('pt')) s+=20;
+  if(n.includes('natural')) s+=35;                       // vozes neurais (Microsoft/Edge)
+  if(n.includes('google')) s+=28;                        // Google pt-BR (Chrome)
+  if(n.includes('luciana')) s+=20;                       // Apple pt-BR
+  if(/(francisca|thalita|brenda|giovanna|yara)/.test(n)) s+=16;
+  if(/(antonio|daniel|felipe|fabio)/.test(n)) s+=8;
+  if(n.includes('multilingual')) s+=6;
+  return s;
+}
+function pickVoice(){
+  if(!('speechSynthesis' in window)) return;
+  const voices = speechSynthesis.getVoices();
+  if(!voices.length) return;
+  const pt = voices.filter(v=>/^pt/i.test(v.lang));
+  const pool = pt.length ? pt : voices;
+  ptVoice = pool.slice().sort((a,b)=>scoreVoice(b)-scoreVoice(a))[0] || null;
+}
+if('speechSynthesis' in window){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+  setTimeout(pickVoice, 300);
+}
+/* "acorda" o motor de voz no 1º toque (evita corte/atraso da 1ª fala) */
+let warmed = false;
+function warmUpSpeech(){
+  if(warmed || !('speechSynthesis' in window)) return;
+  warmed = true;
+  pickVoice();
+  try{ const u=new SpeechSynthesisUtterance(' '); u.volume=0; speechSynthesis.speak(u); }catch(e){}
+}
+/* fala em minúsculas para o sintetizador não soletrar as MAIÚSCULAS */
+function spoken(w){ return (w||'').toLowerCase(); }
+function say(text, rate){
+  if(!('speechSynthesis' in window)) return;
+  const speak = ()=>{
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'pt-BR';
+    u.rate = rate || 0.95;   // ritmo natural
+    u.pitch = 1.0;           // tom natural (sem efeito robótico)
+    u.volume = 1;
+    if(ptVoice) u.voice = ptVoice;
+    speechSynthesis.speak(u);
+  };
+  // cancela com folga para não cortar a próxima fala (comportamento do Chrome)
+  if(speechSynthesis.speaking || speechSynthesis.pending){
+    speechSynthesis.cancel();
+    setTimeout(speak, 150);
+  } else {
+    speak();
+  }
+}
+function speakWord(){
+  if(current) say(spoken(current.w), 0.9);
+}
+
+/* pequenos sons com Web Audio (clique/erro) */
+let actx = null;
+function beep(freq, dur, type){
+  try{
+    actx = actx || new (window.AudioContext||window.webkitAudioContext)();
+    const o = actx.createOscillator();
+    const g = actx.createGain();
+    o.type = type||'sine'; o.frequency.value = freq;
+    o.connect(g); g.connect(actx.destination);
+    g.gain.setValueAtTime(0.0001, actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.2, actx.currentTime+0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime+dur);
+    o.start(); o.stop(actx.currentTime+dur);
+  }catch(e){}
+}
+const okSound  = ()=>{ beep(660,0.12,'triangle'); setTimeout(()=>beep(990,0.16,'triangle'),90); };
+const errSound = ()=>{ beep(180,0.18,'sawtooth'); };
+
+/* ============== UTILS ============== */
+function shuffle(a){
+  a = a.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+
+/* ============== FLUXO DO JOGO ============== */
+function startGame(n){
+  // pede o nome no início do jogo para personalizar o "Parabéns"
+  const nome = currentName();
+  if(!nome){ askName(); return; }
+  playerName = nome;
+  try{ localStorage.setItem('astrobot_nome', playerName); }catch(e){}
+  warmUpSpeech();
+  level = n;
+  score = 0;
+  qIndex = 0;
+  queue = shuffle(WORDS[n]);
+  document.getElementById('score').textContent = score;
+  document.getElementById('levelTag').textContent = n;
+  show('game');
+  loadWord();
+}
+function currentName(){
+  const el = document.getElementById('playerName');
+  return el ? (el.value||'').trim().replace(/\s+/g,' ') : '';
+}
+function askName(){
+  const box = document.querySelector('.name-box');
+  const msg = document.getElementById('nameMsg');
+  const inp = document.getElementById('playerName');
+  if(msg) msg.classList.add('show');
+  if(box){ box.classList.remove('ask'); void box.offsetWidth; box.classList.add('ask'); }
+  if(inp) inp.focus();
+}
+
+function show(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function goHome(){
+  speechSynthesis && speechSynthesis.cancel();
+  document.getElementById('celebrate').classList.remove('show');
+  show('home');
+}
+
+function loadWord(){
+  // reinicia a fila quando acabar (prática infinita, sem repetir tão cedo)
+  if(qIndex >= queue.length){
+    const last = current;
+    queue = shuffle(WORDS[level]);
+    if(last && queue.length>1 && queue[0].w===last.w){ queue.push(queue.shift()); }
+    qIndex = 0;
+  }
+  current = queue[qIndex];
+  step = 0;
+  locked = false;
+
+  document.getElementById('emoji').textContent = current.e;
+  document.getElementById('speech').textContent = "Que figura é essa? 🤔";
+  document.getElementById('botGame').classList.remove('happy');
+
+  renderSlots();
+  renderOptions();
+
+  // fala o nome da figura logo que aparece
+  setTimeout(speakWord, 380);
+}
+
+function renderSlots(){
+  const box = document.getElementById('slots');
+  box.innerHTML = '';
+  current.s.forEach((syl,i)=>{
+    const d = document.createElement('div');
+    d.className = 'slot' + (i===step ? ' next':'');
+    d.id = 'slot'+i;
+    box.appendChild(d);
+  });
+}
+
+function renderOptions(){
+  const box = document.getElementById('options');
+  box.innerHTML = '';
+
+  // sílabas corretas + 2 distratoras que não estejam na palavra
+  const distractors = shuffle(POOL.filter(p=>!current.s.includes(p))).slice(0,2);
+  const tokens = shuffle([...current.s, ...distractors]);
+
+  tokens.forEach(tok=>{
+    const b = document.createElement('button');
+    b.className = 'syl';
+    b.textContent = tok;
+    b.onclick = ()=>onSyllable(tok, b);
+    box.appendChild(b);
+  });
+}
+
+function onSyllable(tok, btn){
+  if(locked) return;
+  const needed = current.s[step];
+
+  if(tok === needed){
+    // acerto da sílaba
+    btn.classList.add('used');
+    const slot = document.getElementById('slot'+step);
+    slot.textContent = tok;
+    slot.classList.remove('next');
+    slot.classList.add('filled');
+    step++;
+    okSound();
+
+    if(step < current.s.length){
+      document.getElementById('slot'+step).classList.add('next');
+    } else {
+      wordComplete();
+    }
+  } else {
+    // erro: feedback gentil, sem punir
+    errSound();
+    btn.classList.add('wrong');
+    document.getElementById('speech').textContent = "Quase! Tenta outra sílaba 😉";
+    setTimeout(()=>btn.classList.remove('wrong'), 450);
+  }
+}
+
+function wordComplete(){
+  locked = true;
+  score++;
+  document.getElementById('score').textContent = score;
+  document.getElementById('botGame').classList.add('happy');
+  document.getElementById('speech').textContent = "Você conseguiu! 🌟";
+
+  document.getElementById('wordDone').textContent = current.w;
+
+  // monta o "Parabéns" personalizado com o nome (sem risco de injeção de HTML)
+  const nm = playerName;
+  const line = document.getElementById('praiseLine');
+  line.textContent = '';
+  if(nm){
+    line.append('🎉 Parabéns, ');
+    const b = document.createElement('b'); b.textContent = nm; line.append(b);
+    line.append('! 🎉');
+  } else {
+    line.textContent = '🎉 Parabéns! 🎉';
+  }
+
+  const cel = document.getElementById('celebrate');
+  cel.classList.add('show');
+  // reinicia o pulinho do Astro Bot a cada vitória
+  const cb = document.getElementById('botCelebrate');
+  if(cb){ cb.classList.remove('happy'); void cb.offsetWidth; cb.classList.add('happy'); }
+  launchConfetti();
+
+  // fala: palavra + Parabéns personalizado (minúsculas e pausa natural)
+  say(spoken(current.w) + (nm ? (". Parabéns, " + nm + "!") : ". Parabéns!"), 0.98);
+}
+
+function nextWord(){
+  document.getElementById('celebrate').classList.remove('show');
+  qIndex++;
+  loadWord();
+}
+
+/* confetes/estrelas */
+function launchConfetti(){
+  const cel = document.getElementById('celebrate');
+  const emojis = ['⭐','✨','🌟','💫','🚀','🪐'];
+  for(let i=0;i<26;i++){
+    const c = document.createElement('div');
+    c.className = 'confetti';
+    c.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+    c.style.left = Math.random()*100 + 'vw';
+    c.style.fontSize = (20+Math.random()*26) + 'px';
+    c.style.animationDuration = (1.8+Math.random()*1.6) + 's';
+    c.style.animationDelay = (Math.random()*0.5) + 's';
+    cel.appendChild(c);
+    setTimeout(()=>c.remove(), 3600);
+  }
+}
+
+/* ============== ESTRELAS DE FUNDO ============== */
+(function makeStars(){
+  const box = document.getElementById('stars');
+  for(let i=0;i<70;i++){
+    const s = document.createElement('span');
+    const size = Math.random()*2.6 + 1;
+    s.style.width = s.style.height = size+'px';
+    s.style.left = Math.random()*100+'vw';
+    s.style.top = Math.random()*100+'vh';
+    s.style.animationDelay = (Math.random()*3)+'s';
+    box.appendChild(s);
+  }
+})();
+
+/* ============== NOME DO JOGADOR ============== */
+/* lembra o último nome usado nesta máquina */
+(function loadName(){
+  try{
+    const saved = localStorage.getItem('astrobot_nome');
+    if(saved){ const el = document.getElementById('playerName'); if(el) el.value = saved; }
+  }catch(e){}
+})();
+/* esconde o aviso assim que começam a digitar */
+document.addEventListener('input', function(e){
+  if(e.target && e.target.id === 'playerName'){
+    const m = document.getElementById('nameMsg'); if(m) m.classList.remove('show');
+  }
+});
+/* Enter no campo de nome começa direto no nível 2 sílabas */
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Enter' && e.target && e.target.id === 'playerName'){ e.preventDefault(); startGame(2); }
+});
+</script>
+</body>
+</html>
